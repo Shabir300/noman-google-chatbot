@@ -1,0 +1,7 @@
+{
+  "name": "Voice-first AI Assistant",
+  "description": "A responsive, voice-first conversational AI assistant. It listens to your voice, processes requests with Gemini, and speaks back with natural text-to-speech audio, creating a seamless conversational experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
